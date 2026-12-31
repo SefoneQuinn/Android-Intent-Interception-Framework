@@ -17,14 +17,6 @@ dispatch — but functionally it only inspects/modifies/drops intents.)
 > point. No hooks are installed yet — interception logic comes next,
 > starting log-only (MVP), then rules.
 
-## Workflow (GitHub is the source of truth)
-
-1. Create a GitHub repo (start **private** — decide public later).
-2. Upload/unzip these starting files **at the repo root** (no extra folder).
-3. Subsequent changes arrive as `*.patch` files (or new commits on GitHub)
-   and are applied selectively by `build.sh --patches <dir>`.
-4. Building happens on your machine (WSL Ubuntu). No Android Studio needed.
-
 ## Build (WSL / Ubuntu, command line only)
 
 Prerequisites:
